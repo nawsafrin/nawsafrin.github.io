@@ -1,0 +1,2 @@
+PHOTO UPLOAD FOLDER
+Copy your approved photographs into the appropriate subfolder. Use the listed filename stem and one of these extensions: .jpg, .jpeg, .png, or .webp. The website automatically displays the matching photo after you refresh the page. If no photo is found, the initials or event placeholder remain. Use square headshots where possible and landscape images for events. Keep images under about 2 MB each.
